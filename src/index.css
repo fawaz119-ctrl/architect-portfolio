@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #EDEAE2;
+  color: #1B1A17;
+}
+
+::selection {
+  background: #2F4538;
+  color: #F7F5F0;
+}
+
+:focus-visible {
+  outline: 2px solid #2F4538;
+  outline-offset: 3px;
+}
+
+/* Signature: faint blueprint grid, used sparingly behind hero + section breaks */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(27,26,23,0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(27,26,23,0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Title-block caption strip, echoes drawing annotation conventions */
+.title-block {
+  border-top: 1px solid #C9C2B2;
+}
+
+.reduce-motion {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
